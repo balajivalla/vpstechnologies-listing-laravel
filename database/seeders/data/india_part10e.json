@@ -1,0 +1,29 @@
+{
+  "Jammu & Kashmir": {
+    "Anantnag": ["Anantnag","Bijbehara","Dooru","Kokernag","Pahalgam","Shahabad","Mattan","Sallar"],
+    "Bandipora": ["Bandipora","Sumbal","Hajin","Ajas"],
+    "Baramulla": ["Baramulla","Sopore","Uri","Pattan","Tangmarg","Rafiabad","Kunzer"],
+    "Budgam": ["Budgam","Beerwah","Magam","Chadoora","Khansahib","Charar-e-Sharif","Narbal"],
+    "Doda": ["Doda","Bhaderwah","Thathri","Gundna","Assar"],
+    "Ganderbal": ["Ganderbal","Kangan","Lar","Wakoora"],
+    "Jammu": ["Jammu","Akhnoor","Ranbir Singh Pura","Bishnah","Dansal","Mandal","Marh","Khour"],
+    "Kathua": ["Kathua","Billawar","Bani","Hiranagar","Basohli","Dinga Amb"],
+    "Kishtwar": ["Kishtwar","Chhatroo","Marwah","Warwan","Paddar","Atholi"],
+    "Kulgam": ["Kulgam","Devsar","Qaimoh","D.H.Pora","Frisal"],
+    "Kupwara": ["Kupwara","Handwara","Sogam","Kralpora","Trehgam","Langate"],
+    "Poonch": ["Poonch","Mandi","Surankote","Mendhar","Balakote"],
+    "Pulwama": ["Pulwama","Pampore","Awantipora","Tral","Rajpora","Litter"],
+    "Rajouri": ["Rajouri","Nowshera","Sunderbani","Kalakote","Thanamandi","Darhal","Budhal"],
+    "Ramban": ["Ramban","Banihal","Gool","Ramban Rural"],
+    "Reasi": ["Reasi","Katra","Pouni","Thakrakote","Mahore"],
+    "Samba": ["Samba","Vijaypur","Ghagwal","Bari Brahmana"],
+    "Shopian": ["Shopian","Zainapora","Keller","Harman","Barbugh"],
+    "Srinagar": ["Srinagar","Shalteng","Khanyar","Chanapora","Eidgah","Batmaloo"],
+    "Udhampur": ["Udhampur","Chenani","Ramnagar","Majalta","Latti"]
+  },
+
+  "Ladakh": {
+    "Leh": ["Leh","Khaltsi","Nubra","Durbuk","Nyoma","Saspol"],
+    "Kargil": ["Kargil","Drass","Sankoo","Zanskar","Shakar-Chiktan"]
+  }
+}

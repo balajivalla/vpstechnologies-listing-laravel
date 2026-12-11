@@ -1,0 +1,23 @@
+{
+  "Rajasthan": {
+    "Jodhpur": ["Balesar", "Baori", "Bhopalgarh", "Jodhpur", "Luni", "Osian", "Phalodi"],
+    "Karauli": ["Hindaun", "Karauli", "Mandrail", "Sapotra"],
+    "Kekri": ["Kekri", "Sarwar"],
+    "Khairthal-Tijara": ["Khairthal", "Tijara"],
+    "Kota": ["Digod", "Khairabad", "Kota", "Ladpura", "Sangod"],
+    "Nagaur": ["Didwana", "Kuchaman", "Ladnun", "Merta", "Nagaur", "Parbatsar"],
+    "Neem Ka Thana": ["Neem Ka Thana", "Sri Madhopur", "Khandela"],
+    "Pali": ["Bali", "Desuri", "Jaitaran", "Marwar Junction", "Pali", "Raipur", "Rohat", "Sojat"],
+    "Phalodi": ["Phalodi", "Lohawat", "Bap"],
+    "Pratapgarh": ["Arnod", "Chhoti Sadri", "Dhariawad", "Pratapgarh"],
+    "Rajsamand": ["Amet", "Bhanner", "Deogarh", "Kumbhalgarh", "Nathdwara", "Rajsamand"],
+    "Salumbar": ["Dhariawad", "Salumbar", "Rishabhdeo"],
+    "Sanchore": ["Sanchore", "Bhinmal"],
+    "Sawai Madhopur": ["Bamanwas", "Gangapur City", "Khandar", "Sawai Madhopur"],
+    "Shahpura": ["Shahpura", "Jahazpur"],
+    "Sikar": ["Danta Ramgarh", "Fatehpur", "Laxmangarh", "Neem Ka Thana", "Sri Madhopur", "Sikar"],
+    "Sirohi": ["Abu Road", "Pindwara", "Reodar", "Sheoganj", "Sirohi"],
+    "Tonk": ["Deoli", "Malpura", "Newai", "Niwai", "Peeplu", "Tonk", "Uniara"],
+    "Udaipur": ["Girwa", "Gogunda", "Jhadol", "Kherwara", "Kotda", "Mavli", "Salumbar", "Vallabhnagar", "Dhariyawad"]
+  }
+}

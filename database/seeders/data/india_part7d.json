@@ -1,0 +1,107 @@
+{
+  "Arunachal Pradesh": {
+    "Tawang": ["Tawang","Lumla","Jang"],
+    "West Kameng": ["Bomdila","Dirang","Kalaktang","Rupa","Thembang"],
+    "East Kameng": ["Seppa","Bameng","Chayangtajo","Khenewa","Sawa"],
+    "Papum Pare": ["Yupia","Doimukh","Balijan","Itanagar"],
+    "Kurung Kumey": ["Koloriang","Damin","Sarli","Parsi-Parlo"],
+    "Kra Daadi": ["Palin","Yangte","Tarak Lungphi"],
+    "Lower Subansiri": ["Ziro","Yachuli","Raga"],
+    "Upper Subansiri": ["Daporijo","Nacho","Limeking","Taksing","Tama Chung Chung"],
+    "West Siang": ["Aalo","Kamba","Likabali","Basar"],
+    "East Siang": ["Pasighat","Mebo","Ruksin"],
+    "Siang": ["Pangin","Boleng"],
+    "Upper Siang": ["Yingkiong","Mariyang","Tuting"],
+    "Lower Siang": ["Likabali","Nari","Dipa"],
+    "Lower Dibang Valley": ["Roing","Dambuk"],
+    "Dibang Valley": ["Anini","Etalin","Mipi"],
+    "Upper Lohit": ["Hayuliang","Metengliang"],
+    "Lohit": ["Tezu","Wakro","Sunpura"],
+    "Namsai": ["Namsai","Chongkham","Lathao"],
+    "Changlang": ["Changlang","Miao","Jairampur","Nampong","Bordumsa"],
+    "Tirap": ["Khonsa","Deomali","Longding"],
+    "Longding": ["Longding","Kanubari","Pumao"]
+  },
+
+  "Manipur": {
+    "Imphal East": ["Porompat","Sawombung","Keirao"],
+    "Imphal West": ["Lamphel","Lamsang","Patsoi","Wangoi"],
+    "Bishnupur": ["Bishnupur","Moirang","Nambol"],
+    "Thoubal": ["Thoubal","Lilong","Kakching"],
+    "Kakching": ["Kakching","Waikhong","Sugnu"],
+    "Churachandpur": ["Churachandpur","Singngat","Henglep","Samulamlan"],
+    "Pherzawl": ["Pherzawl","Thanlon","Vangai Range"],
+    "Chandel": ["Chandel","Khengjoy","Machi"],
+    "Tengnoupal": ["Tengnoupal","Moreh"],
+    "Ukhrul": ["Ukhrul","Jessami","Lungchong Meiphai"],
+    "Kamjong": ["Kamjong","Phungyar","Sahamphung"],
+    "Senapati": ["Mao","Paomata","Purul","Saitu"],
+    "Kangpokpi": ["Kangpokpi","Saikul","Chandel subdivision"],
+    "Tamenglong": ["Tamenglong","Tamei","Tousem"],
+    "Noney": ["Noney","Khoupum","Longmai"],
+    "Jiribam": ["Jiribam","Borobekra"]
+  },
+
+  "Meghalaya": {
+    "East Khasi Hills": ["Shillong","Mawsynram","Pynursla","Khatarshnong"],
+    "West Khasi Hills": ["Nongstoin","Mawshynrut"],
+    "South West Khasi Hills": ["Mawkyrwat","Ranikor"],
+    "Ri-Bhoi": ["Nongpoh","Umling","Jirang"],
+    "East Jaintia Hills": ["Khliehriat","Saipung"],
+    "West Jaintia Hills": ["Jowai","Laskein","Thadlaskein"],
+    "East Garo Hills": ["Williamnagar","Songsak","Samanda"],
+    "West Garo Hills": ["Tura","Dadenggre","Rongram"],
+    "South West Garo Hills": ["Ampati","Zikzak","Mahendraganj"],
+    "South Garo Hills": ["Baghmara","Chokpot","Rongara"],
+    "North Garo Hills": ["Resubelpara","Mendipathar","Bajengdoba"]
+  },
+
+  "Mizoram": {
+    "Aizawl": ["Aizawl","Darlawn","Tlangnuam"],
+    "Lunglei": ["Lunglei","Hnahthial","Lungsen"],
+    "Saiha": ["Saiha","Tuipang"],
+    "Champhai": ["Champhai","Khawbung","Ngopa"],
+    "Lawngtlai": ["Lawngtlai","Chawngte","Lungtian"],
+    "Serchhip": ["Serchhip","Thenzawl","North Vanlaiphai"],
+    "Kolasib": ["Kolasib","Bilkhawthlir","Vairengte"],
+    "Mamit": ["Mamit","West Phaileng","Reiek"],
+    "Hnahthial": ["Hnahthial"],
+    "Khawzawl": ["Khawzawl"],
+    "Saitual": ["Saitual","Phullen","Khawruhlian"]
+  },
+
+  "Nagaland": {
+    "Dimapur": ["Dimapur Sadar","Dhansiripar","Medziphema","Niuland"],
+    "Kohima": ["Kohima Sadar","Jakhama","Chiephobozou"],
+    "Mokokchung": ["Mokokchung","Changtongya","Mangkolemba","Tuli"],
+    "Mon": ["Mon","Tizit","Naginimora","Phomching"],
+    "Phek": ["Phek","Pfutsero","Chizami","Meluri"],
+    "Tuensang": ["Tuensang","Longkhim","Chare","Noklak"],
+    "Wokha": ["Wokha","Bhandari","Sanis","Ralan"],
+    "Zunheboto": ["Zunheboto","Atoizu","Satakha","Akuluto"],
+    "Kiphire": ["Kiphire","Seyochung","Pungro"],
+    "Longleng": ["Longleng","Sakshei"],
+    "Peren": ["Peren","Jalukie","Tening"],
+    "Noklak": ["Noklak","Chingmei","Thonoknyu"]
+  },
+
+  "Tripura": {
+    "West Tripura": ["Agartala","Jirania","Dukli","Hezamara","Bishramganj"],
+    "South Tripura": ["Belonia","Sabroom","Santirbazar","Hrishyamukh"],
+    "Gomati": ["Udaipur","Kakraban","Killa","Amarpur"],
+    "Sepahijala": ["Bishalgarh","Melaghar","Sonamura","Jampuijala"],
+    "Khowai": ["Khowai","Teliamura","Padmabil"],
+    "North Tripura": ["Dharmanagar","Panisagar","Kadamtala"],
+    "Unakoti": ["Kailashahar","Chandipur","Kumarghat"],
+    "Dhalai": ["Ambassa","Kamalanagar","Salema","Longtharai"]
+  },
+
+  "Sikkim": {
+    "Gangtok": ["Gangtok","Pakyong","Rongli"],
+    "Gyalshing": ["Gyalshing","Yuksom","Dentam"],
+    "Mangan": ["Mangan","Chungthang","Kabi-Tingda"],
+    "Namchi": ["Namchi","Ravangla","Melli"],
+    "Soreng": ["Soreng","Sombaria","Chakung"],
+    "Pakyong": ["Pakyong","Rangpo","Regu"]
+  }
+}

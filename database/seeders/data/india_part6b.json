@@ -1,0 +1,28 @@
+{
+  "Jharkhand": {
+    "Bokaro": ["Bermo", "Chandankiyari", "Chas", "Gomia", "Jaridih", "Kasmar", "Nawadih", "Peterwar"],
+    "Chatra": ["Chatra", "Gidhaur", "Itkhori", "Kanha Chatti", "Kunda", "Lawalong", "Mayurhand", "Pathalgada", "Pratappur", "Shaligram Ram"],
+    "Deoghar": ["Deoghar", "Devipur", "Karon", "Madhupur", "Mohammadpur", "Palojori", "Sarath", "Sonaraithadi"],
+    "Dhanbad": ["Baghmara", "Baliapur", "Dhanbad", "Gobindpur", "Jharia", "Kenduadih", "Nirsa", "Topchanchi"],
+    "Dumka": ["Dumka", "Gopikandar", "Jama", "Jarmundi", "Kathikund", "Masalia", "Ramgarh", "Raneshwar", "Saraiyahat", "Shikaripara"],
+    "East Singhbhum": ["Baharagora", "Boram", "Chakulia", "Dhalbhumgarh", "Dumaria", "Ghatshila", "Golmuri-Cum-Jugsalai", "Musabani", "Patamda", "Potka"],
+    "Garhwa": ["Bhandaria", "Bharatpur", "Bishrampur", "Chiniya", "Danda", "Garhwa", "Ketar", "Kharaundhi", "Meral", "Nagar Untari", "Ramna", "Ranka", "Sagma"],
+    "Giridih": ["Bagodar", "Bengabad", "Birni", "Deori", "Dumri", "Giridih", "Gomoh", "Jamua", "Pirtand", "Suriya", "Tisri"],
+    "Godda": ["Basant Roy", "Boarijor", "Godda", "Mahagama", "Meharama", "Pathargama", "Poreyahat", "Sundarpahari", "Thakurgangti"],
+    "Gumla": ["Albert Ekka Jari", "Basia", "Bishunpur", "Chainpur", "Dumri", "Gumla", "Kamdara", "Palkot", "Raidih"],
+    "Hazaribagh": ["Barhi", "Barkagaon", "Bishnugarh", "Chalkusa", "Churchu", "Daroo", "Gorhar", "Hazaribagh", "Ichak", "Katkamsandi", "Padma"],
+    "Jamtara": ["Fatehpur", "Jamtara", "Kundhit", "Karma Tand", "Nala", "Narayanpur"],
+    "Khunti": ["Arki", "Khunti", "Karra", "Murhu", "Rania", "Torpa"],
+    "Koderma": ["Chandwara", "Domchanch", "Jainagar", "Koderma", "Markacho", "Satgawan"],
+    "Latehar": ["Balumath", "Barwadih", "Chandwa", "Garhwa Road", "Herhanj", "Latehar", "Mahuwadand", "Manika"],
+    "Lohardaga": ["Bhandra", "Kairo", "Kisko", "Lohardaga", "Peshrar", "Senha"],
+    "Pakur": ["Amrapara", "Hiranpur", "Litipara", "Maheshpur", "Pakur", "Pakaur", "Rahaspur"],
+    "Palamu": ["Chhatarpur", "Haidernagar", "Hariharganj", "Hussainabad", "Manatu", "Medininagar", "Mohammadganj", "Nawadiha Bazar", "Nawagarh", "Pandu", "Patan", "Pipra", "Satbarwa"],
+    "Ramgarh": ["Barkakana", "Chitarpur", "Dulmi", "Gola", "Mandu", "Patratu", "Ramgarh"],
+    "Ranchi": ["Angara", "Bedo", "Bero", "Bundu", "Chanho", "Itki", "Kanke", "Lapung", "Mandar", "Nagri", "Namkum", "Ormanjhi", "Ratu", "Silli", "Sonahatu", "Tamar"],
+    "Sahebganj": ["Barhait", "Boriyo", "Danda", "Mandro", "Patna", "Rajmahal", "Sahibganj", "Udhwa", "Taljhari"],
+    "Saraikela Kharsawan": ["Chandil", "Gamharia", "Ichagarh", "Kharsawan", "Kuchai", "Nimdih", "Saraikela"],
+    "Simdega": ["Bano", "Bolba", "Jaldega", "Kersai", "Koldega", "Kurdeg", "Pakartand", "Simdega", "Thethaitangar"],
+    "West Singhbhum": ["Chaibasa", "Chakradharpur", "Gudri", "Hatgamharia", "Jagannathpur", "Jhinkpani", "Kumardungi", "Majhgaon", "Manoharpur", "Noamundi", "Sonua", "Tonto", "Tiruldih", "Anandpur"]
+  }
+}

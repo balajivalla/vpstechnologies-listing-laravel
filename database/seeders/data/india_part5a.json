@@ -1,0 +1,29 @@
+{
+  "Uttar Pradesh": {
+    "Agra": ["Agra", "Etmadpur", "Kiraoli", "Kheragarh"],
+    "Aligarh": ["Atrauli", "Gabhana", "Iglas", "Koil"],
+    "Ambedkar Nagar": ["Akbarpur", "Bhiti", "Jalalpur", "Tanda"],
+    "Amethi": ["Amethi", "Gauriganj", "Jagdishpur", "Musafirkhana", "Tiloi"],
+    "Amroha": ["Amroha", "Dhanaura", "Hasanpur"],
+    "Auraiya": ["Auraiya", "Bidhuna"],
+    "Ayodhya": ["Ayodhya", "Bikapur", "Milkipur", "Rudauli", "Sohawal"],
+    "Azamgarh": ["Azamgarh", "Burhanpur", "Lalganj", "Mehnagar", "Nizamabad", "Phulpur", "Sagri"],
+    "Baghpat": ["Baghpat", "Baraut", "Khekra"],
+    "Bahraich": ["Bahraich", "Kaiserganj", "Mahsi", "Nanpara"],
+    "Ballia": ["Ballia", "Bansdih", "Belthara Road", "Rasra", "Sikandarpur"],
+    "Balrampur": ["Balrampur", "Gainsari", "Tulsipur", "Utraula"],
+    "Banda": ["Atarra", "Baberu", "Banda", "Naraini"],
+    "Barabanki": ["Dariyabad", "Fatehpur", "Haidergarh", "Nawabganj", "Ramnagar", "Sirauli Gauspur"],
+    "Bareilly": ["Aonla", "Baheri", "Bareilly", "Faridpur", "Meerganj", "Nawabganj"],
+    "Basti": ["Basti", "Harraiya", "Rudhauli"],
+    "Bhadohi": ["Bhadohi", "Gyanpur", "Aurai"],
+    "Bijnor": ["Bijnor", "Chandpur", "Dhampur", "Nagina", "Noorpur"],
+    "Budaun": ["Budaun", "Bilsi", "Dataganj", "Gunnaur", "Sahaswan", "Ujhani"],
+    "Bulandshahr": ["Anupshahr", "Bulandshahr", "Debai", "Khurja", "Shikarpur", "Sikandrabad"],
+    "Chandauli": ["Chandauli", "Chakia", "Sakaldiha"],
+    "Chitrakoot": ["Karwi", "Mau", "Rajapur"],
+    "Deoria": ["Barhaj", "Bhatpar Rani", "Deoria", "Rudrapur", "Salempur"],
+    "Etah": ["Aliganj", "Etah", "Jalesar"],
+    "Etawah": ["Bharthana", "Chakarnagar", "Etawah", "Jaswantnagar"]
+  }
+}

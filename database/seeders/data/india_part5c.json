@@ -1,0 +1,30 @@
+{
+  "Uttar Pradesh": {
+    "Maharajganj": ["Farenda", "Ghughli", "Maharajganj", "Nautanwa", "Paniyara"],
+    "Mahoba": ["Charkhari", "Kabrai", "Mahoba", "Panja"],
+    "Mainpuri": ["Bhogaon", "Karhal", "Mainpuri"],
+    "Mathura": ["Chaumuha", "Chhata", "Farah", "Goverdhan", "Mathura", "Mahavan"],
+    "Mau": ["Ghosi", "Kopaganj", "Mau", "Muhammadabad Gohna"],
+    "Meerut": ["Baghpat", "Mawana", "Meerut", "Sardhana"],
+    "Mirzapur": ["Chhanbey", "Lalganj", "Marihan", "Mirzapur"],
+    "Moradabad": ["Bilari", "Kanth", "Moradabad", "Thakurdwara"],
+    "Muzaffarnagar": ["Budhana", "Jansath", "Kairana", "Muzaffarnagar", "Shamli"],
+    "Pilibhit": ["Bisalpur", "Pilibhit", "Puranpur"],
+    "Pratapgarh": ["Bela Pratapgarh", "Kunda", "Lalganj", "Patti"],
+    "Prayagraj": ["Bara", "Handia", "Karchhana", "Kaurihar", "Meja", "Phulpur", "Sadar", "Soraon"],
+    "Raebareli": ["Dalmau", "Lalganj", "Maharajganj", "Rae Bareli", "Salon", "Tiloi"],
+    "Rampur": ["Bilaspur", "Milak", "Rampur", "Shahabad", "Suar"],
+    "Saharanpur": ["Behat", "Deoband", "Nakur", "Saharanpur"],
+    "Sambhal": ["Bahjoi", "Chandausi", "Gunnaur", "Sambhal"],
+    "Sant Kabir Nagar": ["Dhanghata", "Khalilabad", "Mehdawal"],
+    "Shahjahanpur": ["Jalalabad", "Powayan", "Shahjahanpur", "Tilhar"],
+    "Shamli": ["Kairana", "Shamli", "Thanabhawan"],
+    "Shravasti": ["Bhinga", "Gilola", "Ikauna"],
+    "Siddharthnagar": ["Barhni", "Bansi", "Domariyaganj", "Itwa", "Naugarh", "Shohratgarh"],
+    "Sitapur": ["Biswan", "Hargaon", "Laharpur", "Mahmudabad", "Misrikh", "Sidhauli", "Sitapur"],
+    "Sonbhadra": ["Babhni", "Dudhi", "Ghorawal", "Robertsganj"],
+    "Sultanpur": ["Amethi", "Baldirai", "Kadipur", "Lambhua", "Sultanpur"],
+    "Unnao": ["Auras", "Bighapur", "Hasanganj", "Purwa", "Safipur", "Unnao"],
+    "Varanasi": ["Pindra", "Sadar", "Varanasi"]
+  }
+}

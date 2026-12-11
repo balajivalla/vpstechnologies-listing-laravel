@@ -1,0 +1,29 @@
+{
+  "Rajasthan": {
+    "Ajmer": ["Ajmer", "Beawar", "Kekri", "Masuda", "Nasirabad", "Pushkar", "Sarwar"],
+    "Alwar": ["Alwar", "Behror", "Bansur", "Laxmangarh", "Kishangarh Bas", "Kotkasim", "Mandawar", "Ramgarh", "Rajgarh", "Thanagazi", "Tijara"],
+    "Anupgarh": ["Anupgarh", "Gharsana", "Ramsinghpur", "Rawla", "Chhatargarh"],
+    "Balotra": ["Balotra", "Pachpadra", "Siwana"],
+    "Baran": ["Anta", "Atru", "Baran", "Chhabra", "Chhipabarod", "Kishanganj", "Mangrol", "Shahbad"],
+    "Barmer": ["Barmer", "Baytu", "Gudamalani", "Pachpadra", "Ramsar", "Sheo"],
+    "Beawar": ["Beawar", "Masuda", "Shahpura"],
+    "Bharatpur": ["Bharatpur", "Bayana", "Deeg", "Kumher", "Nadbai", "Pahari", "Rupbas", "Weir"],
+    "Bhilwara": ["Asind", "Banera", "Bijoliya", "Gangapur", "Hurda", "Jahazpur", "Kotri", "Mandal", "Raipur", "Sahara", "Shahpura"],
+    "Bikaner": ["Bikaner", "Kolayat", "Lunkaransar", "Nokha", "Poogal"],
+    "Bund i": ["Talera", "Hindoli", "Keshoraipatan", "Bund i", "Kapren"],
+    "Chittorgarh": ["Begun", "Bhadesar", "Chittorgarh", "Dungla", "Gangrar", "Kapasan", "Nimbahera"],
+    "Dausa": ["Baswa", "Dausa", "Lalsot", "Mahwa", "Mandawar", "Sikrai"],
+    "Dholpur": ["Bari", "Baseri", "Dholpur", "Rajakhera", "Saipau"],
+    "Didwana-Kuchaman": ["Didwana", "Kuchaman City", "Parbatsar"],
+    "Dungarpur": ["Aspur", "Dungarpur", "Sagwara", "Simalwara"],
+    "Ganganagar": ["Ganganagar", "Sadulshahar", "Karanpur", "Padampur", "Raisinghnagar", "Anupgarh"],
+    "Gangapur City": ["Gangapur", "Wazirpur", "Toda Bhim"],
+    "Hanumangarh": ["Bhadra", "Hanumangarh", "Nohar", "Pilibanga", "Rawatsar", "Sangaria", "Tibi"],
+    "Jaipur": ["Amber", "Bassi", "Chomu", "Jaipur", "Jhotwara", "Phagi", "Sanganer", "Shahpura"],
+    "Jaipur Rural": ["Kotputli", "Viratnagar", "Jamwa Ramgarh"],
+    "Jaisalmer": ["Fatehgarh", "Jaisalmer", "Nachna", "Pokaran"],
+    "Jalore": ["Ahore", "Bagoda", "Bhinmal", "Jalore", "Raniwara", "Sanchore"],
+    "Jhalawar": ["Aklera", "Bhawani Mandi", "Dag", "Jhalarapatan", "Jhalawar", "Khanpur", "Manohar Thana", "Pirawa"],
+    "Jhunjhunu": ["Bissau", "Chirawa", "Jhunjhunu", "Khetri", "Nawalgarh", "Pilani", "Surajgarh"]
+  }
+}

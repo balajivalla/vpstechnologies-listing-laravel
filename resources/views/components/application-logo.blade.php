@@ -1,0 +1,2 @@
+<!-- <img src="{{ asset('logo/photorido_logo_img.svg') }}" {{ $attributes }} alt="Photorido Logo"/> -->
+<img src="{{ asset('images/front_end/photorido_logo.png') }}" {{ $attributes }} alt="Photorido Logo">

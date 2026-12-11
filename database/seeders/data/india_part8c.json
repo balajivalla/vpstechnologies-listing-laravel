@@ -1,0 +1,13 @@
+{
+  "Goa": {
+    "North Goa": ["Bardez","Bicholim","Pernem","Sattari","Tiswadi","Ponda"],
+    "South Goa": ["Canacona","Mormugao","Quepem","Salcete","Sanguem","Dharbandora"]
+  },
+  "Dadra and Nagar Haveli": {
+    "Dadra & Nagar Haveli": ["Silvassa","Khanvel","Naroli","Rakholi","Dadra","Saily","Samarvarni"]
+  },
+  "Daman and Diu": {
+    "Daman": ["Daman","Dabhel","Kadaiya"],
+    "Diu": ["Diu","Ghoghla","Vanakbara"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Uttar Pradesh": {
+    "Unnao": ["Unnao","Bighapur","Hasanganj","Purwa","Safipur","Bangarmau"],
+    "Varanasi": ["Varanasi","Pindra","Ramnagar","Sewapuri"],
+    "Chitrakoot": ["Karwi","Mau","Manikpur","Ramnagar"],
+    "Hapur": ["Hapur","Garhmukteshwar","Dhaulana"],
+    "Ghaziabad": ["Ghaziabad","Modinagar","Loni"],
+    "Amethi": ["Amethi","Gauriganj","Tiloi","Musafirkhana","Jagdishpur"],
+    "Hathras": ["Hathras","Sadabad","Sikandra Rao","Hasayan"],
+    "Kasganj": ["Kasganj","Patiyali","Soron"],
+    "Shamli": ["Shamli","Kairana","Thana Bhawan"],
+    "Sambhal": ["Sambhal","Gunnaur","Asmoli","Chandausi"],
+    "Baghpat": ["Baghpat","Baraut","Khekra"],
+    "Balrampur": ["Balrampur","Tulsipur","Utraula","Gaisari"],
+    "Gautam Buddha Nagar": ["Dankaur","Dadri","Noida","Jewar"],
+    "Prayagraj": ["Phulpur","Handia","Karchhana","Meja","Bara","Koraon","Soraon","Prayagraj City"],
+    "Ayodhya": ["Faizabad","Bikapur","Rudauli","Sohawal","Milkipur"],
+    "Bhadohi": ["Gyanpur","Bhadohi","Aurai"],
+    "Shrawasti": ["Bhinga","Ikauna","Jamunaha"],
+    "Sant Ravidas Nagar": ["Gyanpur","Bhadohi","Aurai"]
+  }
+}

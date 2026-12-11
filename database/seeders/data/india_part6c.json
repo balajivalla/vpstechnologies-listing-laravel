@@ -1,0 +1,26 @@
+{
+  "West Bengal": {
+    "Alipurduar": ["Alipurduar I","Alipurduar II","Madarihat–Birpara","Kalchini","Kumargram","Falakata"],
+    "Bankura": ["Bankura I","Bankura II","Barjora","Chhatna","Gangajalghati","Hirbandh","Indpur","Khatra","Mejia","Onda","Ranibandh","Raipur","Saltora","Sarenga","Simlapal","Sonamukhi","Taldangra","Vishnupur"],
+    "Birbhum": ["Bolpur–Sriniketan","Illambazar","Nanoor","Labpur","Sainthia","Mayureswar I","Mayureswar II","Rampurhat I","Rampurhat II","Nalhati I","Nalhati II","Murarai I","Murarai II"],
+    "Cooch Behar": ["Cooch Behar I","Cooch Behar II","Dinhata I","Dinhata II","Haldibari","Mathabhanga I","Mathabhanga II","Mekliganj","Sitai","Sitalkuchi","Tufanganj I","Tufanganj II"],
+    "Dakshin Dinajpur": ["Balurghat","Hili","Kumarganj","Gangarampur","Tapan","Harirampur","Bansihari","Kushmandi"],
+    "Darjeeling": ["Darjeeling Pulbazar","Jorebunglow Sukiapokhri","Mirik","Rangli Rangliot","Kurseong","Naxalbari","Phansidewa","Kharibari","Kalimpong I","Kalimpong II","Gorubathan"],
+    "Hooghly": ["Arambagh","Goghat I","Goghat II","Pursurah","Tarakeswar","Haripal","Singur","Chanditala I","Chanditala II","Jangipara","Serampore Uttarpara","Chinsurah Mogra","Pandua","Balagarh"],
+    "Howrah": ["Bagnan I","Bagnan II","Amta I","Amta II","Udaynarayanpur","Jagatballavpur","Domjur","Bally–Jagacha","Panchla","Sankrail","Uluberia I","Uluberia II"],
+    "Jalpaiguri": ["Jalpaiguri Sadar","Rajganj","Maynaguri","Dhupguri","Matiali","Nagrakata","Mal"],
+    "Jhargram": ["Binpur I","Binpur II","Gopiballavpur I","Gopiballavpur II","Jhargram","Nayagram","Sankrail"],
+    "Kalimpong": ["Kalimpong I","Kalimpong II","Gorubathan"],
+    "Kolkata": ["Kolkata Municipal Corporation"],
+    "Malda": ["English Bazar","Manikchak","Kaliachak I","Kaliachak II","Kaliachak III","Old Malda","Habibpur","Gazole","Chanchal I","Chanchal II","Ratua I","Ratua II"],
+    "Murshidabad": ["Berhampore","Hariharpara","Nabagram","Beldanga I","Beldanga II","Kandi","Baishnabnagar","Raghunathganj I","Raghunathganj II","Suti I","Suti II","Samserganj","Jangipur","Sagardighi","Farakka","Lalgola","Bhagwangola I","Bhagwangola II","Domkal","Jalangi"],
+    "Nadia": ["Krishnanagar I","Krishnanagar II","Kalyani","Haringhata","Chakdaha","Ranaghat I","Ranaghat II","Karimpur I","Karimpur II","Kaliganj","Tehatta I","Tehatta II","Chapra","Hanskhali"],
+    "North 24 Parganas": ["Amdanga","Barrackpore I","Barrackpore II","Barasat I","Barasat II","Basirhat I","Basirhat II","Baduria","Deganga","Habra I","Habra II","Haroa","Minakhan","Rajarhat","Sandeshkhali I","Sandeshkhali II","Bongaon","Gaighata"],
+    "Paschim Bardhaman": ["Asansol","Durgapur-Faridpur","Kanksa","Pandabeswar","Barabani","Raniganj","Jamuria","Salant"],
+    "Paschim Medinipur": ["Daspur I","Daspur II","Debra","Ghatal","Narayangarh","Pingla","Sabang","Keshpur","Midnapore","Garhbeta I","Garhbeta II","Garhbeta III","Chandrakona I","Chandrakona II"],
+    "Purba Bardhaman": ["Burdwan I","Burdwan II","Bhatar","Galsi I","Galsi II","Jamalpur","Kalna I","Kalna II","Ketugram I","Ketugram II","Katwa I","Katwa II","Manteswar","Memari I","Memari II","Purbasthali I","Purbasthali II","Raina I","Raina II"],
+    "Purba Medinipur": ["Contai I","Contai II","Contai III","Deshapran","Egra I","Egra II","Khejuri I","Khejuri II","Kolaghat","Mohanpur","Nandigram I","Nandigram II","Potashpur I","Potashpur II","Ramnagar I","Ramnagar II"],
+    "Purulia": ["Arsha","Bagmundi","Balarampur","Barabazar","Hura","Jhalda I","Jhalda II","Kashipur","Manbazar I","Manbazar II","Manbazar III","Puncha","Purulia I","Purulia II","Para"],
+    "South 24 Parganas": ["Bhangar I","Bhangar II","Magrahat I","Magrahat II","Canning I","Canning II","Baruipur","Jaynagar I","Jaynagar II","Kultali","Basanti","Gosaba","Kakdwip","Sagar","Namkhana","Patharpratima","Mathurapur I","Mathurapur II","Diamond Harbour I","Diamond Harbour II","Thakurpukur-Mahestala"]
+  }
+}

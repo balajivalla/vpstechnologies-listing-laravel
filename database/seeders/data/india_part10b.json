@@ -1,0 +1,27 @@
+{
+  "Punjab": {
+    "Amritsar": ["Amritsar I","Amritsar II","Ajnala","Rajasansi","Attari","Majitha"],
+    "Barnala": ["Barnala","Tapa","Mehal Kalan","Sehna"],
+    "Bathinda": ["Bathinda","Rampura Phul","Talwandi Sabo","Maur"],
+    "Faridkot": ["Faridkot","Jaitu","Kot Kapura"],
+    "Fatehgarh Sahib": ["Fatehgarh Sahib","Amloh","Bassi Pathana","Khamano"],
+    "Fazilka": ["Abohar","Fazilka","Jalalabad","Arniwala"],
+    "Ferozepur": ["Ferozepur","Zira","Guruharsahai","Makhu"],
+    "Gurdaspur": ["Gurdaspur","Batala","Dera Baba Nanak","Kalanaur","Dhariwal","Fatehgarh Churian"],
+    "Hoshiarpur": ["Hoshiarpur","Dasuya","Mukerian","Garhshankar","Tanda"],
+    "Jalandhar": ["Jalandhar I","Jalandhar II","Nakodar","Phillaur","Shahkot","Kartarpur"],
+    "Kapurthala": ["Kapurthala","Phagwara","Sultanpur Lodhi","Bhulath"],
+    "Ludhiana": ["Ludhiana East","Ludhiana West","Payal","Raikot","Samrala","Khanna","Jagraon","Machhiwara"],
+    "Mansa": ["Mansa","Budhlada","Sardulgarh"],
+    "Moga": ["Moga","Bagha Purana","Nihal Singh Wala","Dharamkot"],
+    "Muktsar Sahib": ["Malout","Muktsar","Gidderbaha","Lambi"],
+    "Pathankot": ["Pathankot","Dhar Kalan","Bhoa"],
+    "Patiala": ["Patiala","Rajpura","Nabha","Samana","Patran","Shutrana"],
+    "Rupnagar": ["Rupnagar","Anandpur Sahib","Chamkaur Sahib","Morinda"],
+    "Sangrur": ["Sangrur","Dhuri","Sunam","Lehra","Malerkotla"],
+    "SAS Nagar (Mohali)": ["Mohali","Kharar","Dera Bassi"],
+    "SBS Nagar (Nawanshahr)": ["Nawanshahr","Balachaur","Banga","Aur"],
+    "Sri Muktsar Sahib": ["Malout","Muktsar","Gidderbaha"],
+    "Tarn Taran": ["Tarn Taran","Patti","Khadur Sahib","Chohla Sahib"]
+  }
+}

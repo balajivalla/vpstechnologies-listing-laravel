@@ -1,0 +1,18 @@
+{
+  "Delhi": {
+    "Central Delhi": ["Pahar Ganj","Darya Ganj","Karol Bagh"],
+    "East Delhi": ["Gandhi Nagar","Preet Vihar","Vivek Vihar"],
+    "New Delhi": ["Chanakyapuri","Connaught Place","Parliament Street"],
+    "North Delhi": ["Alipur","Civil Lines","Model Town"],
+    "North East Delhi": ["Seelampur","Yamuna Vihar","Karawal Nagar"],
+    "North West Delhi": ["Rohini","Kanjhawala","Saraswati Vihar"],
+    "Shahdara": ["Seemapuri","Vivek Vihar","Shahdara"],
+    "South Delhi": ["Hauz Khas","Saket","Mehrauli"],
+    "South East Delhi": ["Defence Colony","Kalkaji","Sarita Vihar"],
+    "South West Delhi": ["Najafgarh","Dwarka","Kapashhera"],
+    "West Delhi": ["Patel Nagar","Rajouri Garden","Punjabi Bagh"]
+  },
+  "Chandigarh": {
+    "Chandigarh": ["Chandigarh","Manimajra","Sarangpur","Dhanas"]
+  }
+}

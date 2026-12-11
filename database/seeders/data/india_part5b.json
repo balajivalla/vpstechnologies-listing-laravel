@@ -1,0 +1,29 @@
+{
+  "Uttar Pradesh": {
+    "Ayodhya": ["Ayodhya", "Bikapur", "Milkipur", "Rudauli", "Sohawal"],
+    "Farrukhabad": ["Amritpur", "Farrukhabad", "Kaimganj"],
+    "Fatehpur": ["Bindki", "Fatehpur", "Khaga"],
+    "Firozabad": ["Firozabad", "Jasrana", "Shikohabad", "Tundla"],
+    "Gautam Buddha Nagar": ["Dadri", "Jewar", "Sadar Noida"],
+    "Ghaziabad": ["Ghaziabad", "Modinagar", "Hapur"],
+    "Ghazipur": ["Ghazipur", "Jakhanian", "Mohammadabad", "Saidpur", "Zamania"],
+    "Gonda": ["Colonelganj", "Gonda", "Mankapur", "Tarabganj"],
+    "Gorakhpur": ["Campierganj", "Gorakhpur", "Khajani", "Pipraich", "Sahjanwa"],
+    "Hamirpur": ["Hamirpur", "Maudaha", "Rath", "Sarila"],
+    "Hapur": ["Dhaulana", "Garhmukteshwar", "Hapur"],
+    "Hardoi": ["Bilgram", "Hardoi", "Sandila", "Sawayajpur", "Shahabad"],
+    "Hathras": ["Hathras", "Sadabad", "Sasni"],
+    "Jalaun": ["Jalaun", "Kalpi", "Konch", "Madhogarh"],
+    "Jaunpur": ["Badlapur", "Jaunpur", "Kerakat", "Machhlishahr", "Mariahu", "Shahganj"],
+    "Jhansi": ["Babina", "Baragaon", "Jhansi", "Mauranipur", "Moth", "Talbehat"],
+    "Kannauj": ["Chhibramau", "Gursahaiganj", "Kannauj", "Tirwa"],
+    "Kanpur Dehat": ["Akbarpur", "Bilhaur", "Rasulabad", "Sikandra"],
+    "Kanpur Nagar": ["Bilhaur", "Ghatampur", "Kanpur", "Sadar"],
+    "Kasganj": ["Kasganj", "Patiyali", "Sahawar"],
+    "Kaushambi": ["Chail", "Manjhanpur", "Sarsawan"],
+    "Kheri": ["Gola Gokarannath", "Lakhimpur", "Mohammadi", "Nighasan", "Palia"],
+    "Kushinagar": ["Kaptanganj", "Khadda", "Padrauna", "Hata", "Tamkuhi Raj"],
+    "Lalitpur": ["Birdha", "Jakhaura", "Lalitpur", "Mahroni"],
+    "Lucknow": ["Bakshi Ka Talab", "Lucknow", "Mohanlalganj", "Malihabad"]
+  }
+}

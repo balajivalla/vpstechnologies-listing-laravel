@@ -1,0 +1,26 @@
+{
+  "Haryana": {
+    "Ambala": ["Ambala","Ambala Cantt","Barara","Naraingarh","Saha"],
+    "Bhiwani": ["Bhiwani","Tosham","Loharu","Siwani","Bawani Khera","Kairu"],
+    "Charkhi Dadri": ["Charkhi Dadri","Badhra","Bondkalan"],
+    "Faridabad": ["Faridabad","Ballabgarh","Tigaon"],
+    "Fatehabad": ["Fatehabad","Ratia","Tohana","Bhuna","Jakhal"],
+    "Gurugram": ["Gurugram","Sohna","Pataudi","Manesar","Wazirabad"],
+    "Hisar": ["Hisar","Hansi","Narnaund","Barwala","Adampur","Uklana"],
+    "Jhajjar": ["Jhajjar","Bahadurgarh","Beri","Matenhail"],
+    "Jind": ["Jind","Narwana","Pillukhera","Safidon","Julana"],
+    "Kaithal": ["Kaithal","Guhla","Cheeka","Rajound","Kalayat","Pundri"],
+    "Karnal": ["Karnal","Gharaunda","Assandh","Nilokheri","Indri"],
+    "Kurukshetra": ["Kurukshetra","Pehowa","Shahbad","Ladwa","Babain"],
+    "Mahendragarh": ["Narnaul","Mahendragarh","Ateli","Kanina","Nangal Chaudhary"],
+    "Nuh": ["Nuh","Punhana","Ferozepur Jhirka","Tauru"],
+    "Palwal": ["Palwal","Hodal","Hathin","Pingwan"],
+    "Panchkula": ["Panchkula","Barwala","Kalka","Pinjore"],
+    "Panipat": ["Panipat","Samalkha","Israna","Bapoli"],
+    "Rewari": ["Rewari","Bawal","Kosli","Jatusana"],
+    "Rohtak": ["Rohtak","Meham","Sampla","Kalanaur"],
+    "Sirsa": ["Sirsa","Dabwali","Rania","Ellenabad","Kalanwali"],
+    "Sonipat": ["Sonipat","Ganaur","Kharkhoda","Gohana","Rai","Mundlana"],
+    "Yamunanagar": ["Yamunanagar","Jagadhri","Radaur","Chhachhrauli","Bilaspur"]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Himachal Pradesh": {
+    "Bilaspur": ["Bilaspur","Ghumarwin","Jhanduta","Swarghat","Naina Devi"],
+    "Chamba": ["Chamba","Dalhousie","Bharmour","Churah","Pangi","Saluni"],
+    "Hamirpur": ["Hamirpur","Barsar","Nadaun","Bhoranj","Sujanpur"],
+    "Kangra": ["Dharamshala","Kangra","Palampur","Baijnath","Dehra","Jaisinghpur","Nurpur","Indora","Fatehpur","Jawali"],
+    "Kinnaur": ["Kalpa","Nichar","Pooh"],
+    "Kullu": ["Kullu","Manali","Banjar","Nirmand","Anni"],
+    "Lahaul and Spiti": ["Keylong","Udaipur","Kaza","Spiti"],
+    "Mandi": ["Mandi","Sundernagar","Joginder Nagar","Karsog","Paddar","Sarkaghat","Balh","Gohar"],
+    "Shimla": ["Shimla","Theog","Chopal","Rohru","Rampur","Jubbal","Kotkhai","Narkanda"],
+    "Sirmaur": ["Nahan","Paonta Sahib","Rajgarh","Shillai","Haripurdhar"],
+    "Solan": ["Solan","Nalagarh","Kasauli","Arki","Dharampur"],
+    "Una": ["Una","Amb","Bangana","Gagret","Haroli"]
+  }
+}

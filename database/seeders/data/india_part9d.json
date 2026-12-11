@@ -1,0 +1,17 @@
+{
+  "Uttarakhand": {
+    "Almora": ["Almora","Bhikiyasain","Dwarahat","Jainti","Ranikhet","Someshwar"],
+    "Bageshwar": ["Bageshwar","Kanda","Kapkot"],
+    "Chamoli": ["Gopeshwar","Joshimath","Karnaprayag","Tharali","Pokhari","Narayanbagar","Gairsain"],
+    "Champawat": ["Champawat","Lohaghat","Pati","Barakot"],
+    "Dehradun": ["Dehradun","Vikasnagar","Rishikesh","Kalsi","Tyuni"],
+    "Haridwar": ["Haridwar","Roorkee","Laksar","Bhagwanpur","Khanpur","Manglaur"],
+    "Nainital": ["Nainital","Haldwani","Ramgarh","Ramnagar","Betalghat","Dhari"],
+    "Pauri Garhwal": ["Pauri","Kotdwar","Chaubattakhal","Dhumakot","Srinagar","Yamkeshwar","Thalisain"],
+    "Pithoragarh": ["Pithoragarh","Gangolihat","Didihat","Dharchula","Berinag","Munakot"],
+    "Rudraprayag": ["Rudraprayag","Augustmuni","Ukhimath","Jakholi"],
+    "Tehri Garhwal": ["New Tehri","Chamba","Devprayag","Narendranagar","Ghansali","Pratapnagar"],
+    "Udham Singh Nagar": ["Rudrapur","Kichha","Gadarpur","Sitarganj","Khatima","Bajpur"],
+    "Uttarkashi": ["Uttarkashi","Bhatwari","Dunda","Purola","Mori"]
+  }
+}
