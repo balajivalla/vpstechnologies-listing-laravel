@@ -32,6 +32,11 @@ pnpm-debug.log*
 *.log
 /database/*.sqlite
 /database/*.sqlite-*
+/storage/aadhar_uploads/
+/storage/business_profiles/
+/storage/featured_images/
+/storage/portfolio/
+/storage/user_*/
 
 # Local certificates and backup files
 /localhost*.crt
